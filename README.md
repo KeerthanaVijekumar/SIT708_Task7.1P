@@ -133,13 +133,3 @@ app/src/main/res/layout/
 
 ---
 
-## Future Directions
-
-Future enhancements planned for this app include:
-- Cloud database integration (Firebase) for cross-device access
-- AI-powered image recognition to auto-suggest categories
-- Push notifications to alert users of matching items
-- Map integration to display item locations visually
-- In-app messaging between poster and finder
-
----
